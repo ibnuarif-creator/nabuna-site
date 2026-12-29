@@ -1,0 +1,38 @@
+[
+    {
+        "id": "lava-cheese-nb01",
+        "name": "Lava Cheese",
+        "price": 47000,
+        "desc": "Isian kejunya melimpah dan meleleh saat dimakan. 5 sosis per pack, ±225 gr.",
+        "image": "images/lava-cheese.jpg",
+        "featured": true,
+        "whatsapp": ""
+    },
+    {
+        "id": "original-nb02",
+        "name": "Original",
+        "price": 35000,
+        "desc": "5 sosis per pack, ±195 gr.",
+        "image": "images/original.jpg",
+        "featured": false,
+        "whatsapp": ""
+    },
+    {
+        "id": "wortel-nb03",
+        "name": "Wortel",
+        "price": 35000,
+        "desc": "5 sosis per pack, ±195 gr.",
+        "image": "images/wortel.jpg",
+        "featured": false,
+        "whatsapp": ""
+    },
+    {
+        "id": "pedas-nb04",
+        "name": "Pedas",
+        "price": 36000,
+        "desc": "5 sosis per pack, ±195 gr.",
+        "image": "images/pedas.jpg",
+        "featured": false,
+        "whatsapp": ""
+    }
+]
